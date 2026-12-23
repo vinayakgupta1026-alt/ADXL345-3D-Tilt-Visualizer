@@ -2,7 +2,7 @@
 
 A real-time roll and pitch tilt measurement system built with an **Arduino** and an **ADXL345 3-axis accelerometer** over register-level **4-wire SPI**, visualized in real time with a **Processing (Java)** 3D dashboard.
 
-![3D Tilt Demo](docs/demo.gif)
+![3D Tilt Demo](demo.gif)
 
 ## Technical Overview
 * **Register-Level 4-Wire SPI:** Uses `SPI.h` at `1 MHz` (`SPI_MODE3`, `MSBFIRST`) to verify `DEVID` (`0x00`) and configure the sensor directly:
